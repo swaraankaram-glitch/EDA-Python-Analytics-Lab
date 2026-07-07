@@ -1,0 +1,14 @@
+column_name,data_type,description,null_count,unique_count,example_values
+order_id,str,Categorical or identifier field used to group and track orders.,0,481,ORD-0001; ORD-0002; ORD-0003; ORD-0004; ORD-0005
+order_date,str,Categorical or identifier field used to group and track orders.,0,169,2026-01-24; 2026-02-10; 2026-06-19; 2026-06-20; 2026-03-22
+region,str,Categorical or identifier field used to group and track orders.,2,4,East; North; South; South; South
+category,str,Categorical or identifier field used to group and track orders.,0,5,Home; Stationery; Grocery; Home; Grocery
+product,str,Categorical or identifier field used to group and track orders.,0,20,Lamp; Notebook; Snacks; Mug; Oil
+channel,str,Categorical or identifier field used to group and track orders.,0,3,Store; Store; Store; Store; Online
+quantity,float64,Numeric field describing order volume or operational timing.,3,12,5.0; 7.0; 3.0; 1.0; 6.0
+unit_price,float64,"Monetary field related to pricing, revenue, and profitability.",0,478,826.09; 193.23; 549.95; 195.67; 145.39
+discount,float64,"Monetary field related to pricing, revenue, and profitability.",2,7,0.0; 0.15; 0.0; 0.0; 0.2
+sales,float64,"Monetary field related to pricing, revenue, and profitability.",0,480,4130.45; 1149.72; 1649.84; 195.67; 697.89
+profit,float64,"Monetary field related to pricing, revenue, and profitability.",0,479,1496.93; 345.05; 697.47; 81.81; 158.86
+delivery_days,int64,Numeric field describing order volume or operational timing.,0,10,3; 6; 9; 5; 5
+customer_satisfaction,float64,Rating field capturing customer experience on a numeric scale.,0,36,3.9; 3.7; 3.8; 3.1; 3.5

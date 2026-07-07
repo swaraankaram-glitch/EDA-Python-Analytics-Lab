@@ -1,0 +1,4 @@
+Sample_Size_n,Sample_Mean,Standard_Error,95_CI_Lower,95_CI_Upper,True_Population_Mean,Captured_Truth
+30,3673.37,671.0,2358.21,4988.54,3269.57,True
+100,3572.6,385.47,2817.08,4328.13,3269.57,True
+250,3239.36,218.23,2811.63,3667.1,3269.57,True

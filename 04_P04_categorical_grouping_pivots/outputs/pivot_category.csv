@@ -1,0 +1,6 @@
+category,quantity_sum,quantity_mean,sales_sum,sales_mean,profit_sum,profit_mean,profit_rank
+Apparel,695.0,6.88,458629.7,4540.89,135978.51,1346.32,2
+Electronics,538.0,5.85,505478.96,5494.34,162462.12,1765.89,1
+Grocery,634.0,6.54,221231.41,2280.74,71070.02,732.68,4
+Home,683.0,6.76,308000.12,3049.51,94400.98,934.66,3
+Stationery,570.0,6.33,79325.12,881.39,23994.26,266.6,5

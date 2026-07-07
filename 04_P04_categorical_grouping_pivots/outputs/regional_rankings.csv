@@ -1,0 +1,5 @@
+region,total_sales,total_profit,total_quantity,sales_rank,profit_rank
+East,473449.44,148012.84,814.0,1,1
+North,406884.31,129660.56,801.0,2,2
+South,303897.98,86963.46,672.0,4,4
+West,385805.72,122558.61,801.0,3,3

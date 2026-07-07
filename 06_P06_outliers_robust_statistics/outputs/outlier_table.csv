@@ -1,0 +1,3 @@
+Metric,Q1,Q3,IQR,Lower_Fence,Upper_Fence,Outlier_Count,Outlier_Percentage
+sales,940.21,4725.77,3785.56,-4738.13,10404.11,23,4.78
+profit,278.79,1404.99,1126.2,-1410.51,3094.29,29,6.03

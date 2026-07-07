@@ -1,0 +1,4 @@
+channel,quantity_sum,quantity_mean,sales_sum,sales_mean,profit_sum,profit_mean,performance_ratio
+Online,1101.0,6.51,554500.94,3281.07,180763.48,1069.61,0.326
+Partner,998.0,6.61,515864.18,3416.32,143856.14,952.69,0.2789
+Store,1021.0,6.34,502300.19,3119.88,163286.27,1014.2,0.3251

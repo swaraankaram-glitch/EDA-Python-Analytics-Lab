@@ -1,0 +1,8 @@
+column,distribution_note,typical_range,iqr_rule_bounds
+quantity,left-skewed,4.0 to 9.0,-3.5 to 16.5
+unit_price,right-skewed,194.11 to 751.82,-642.455 to 1588.3850000000002
+discount,roughly symmetric,0.02 to 0.15,-0.17500000000000002 to 0.345
+sales,right-skewed,940.21 to 4725.77,-4738.13 to 10404.11
+profit,right-skewed,278.79 to 1404.99,-1410.5100000000002 to 3094.29
+delivery_days,roughly symmetric,3.0 to 5.0,0.0 to 8.0
+customer_satisfaction,roughly symmetric,3.1 to 4.2,1.45 to 5.8500000000000005
